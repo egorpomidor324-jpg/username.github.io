@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Космические факты</title>
+    <style>
+        body {
+            /* Фон сайта */
+            background: linear-gradient(135deg, #0f202a, #203a43, #2c5364);
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            /* Текст разных шрифтов и размеров */
+            font-family: 'Courier New', monospace;
+            font-size: 3em;
+            text-align: center;
+            color: #ffcc00; /* Жёлтый цвет */
+            margin-bottom: 10px;
+        }
+        h2 {
+            font-family: Georgia, serif;
+            font-size: 1.8em;
+            color: #add8e6; /* Светло-голубой цвет */
+            border-bottom: 2px solid #add8e6;
+            padding-bottom: 5px;
+        }
+        p.main-text {
+            font-family: 'Times New Roman', serif;
+            font-size: 1.2em;
+            line-height: 1.6;
+            color: #f0f0f0;
+            margin-bottom: 20px;
+        }
+        p.highlight {
+            font-weight: bold;
+            font-size: 1.1em;
+            color: #ffffcc; /* Кремовый цвет */
+            background-color: rgba(0, 0, 0, 0.3);
+            padding: 10px;
+            border-left: 5px solid #ffcc00;
+        }
+        img {
+            display: block;
+            margin: 0 auto;
+            max-width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+        th, td {
+            border: 1px solid #add8e6;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #0f202a;
+            color: #ffcc00;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Тайны Вселенной</h1>
+    
+    <h2>Что мы знаем о космосе?</h2>
+    
+    <p class="main-text">
+        Космос — это бескрайнее пространство, наполненное звёздами, планетами и загадками. Человечество всегда стремилось узнать больше о том, что находится за пределами нашей планеты. Современные телескопы позволяют нам заглядывать в прошлое Вселенной, видя свет, который шёл к нам миллиарды лет.
+    </p>
+    
+    <p class="highlight">
+        Интересный факт: Свет от Солнца доходит до Земли всего за 8 минут и 20 секунд, хотя расстояние между ними составляет около 150 миллионов километров.
+    </p>
+
+    <!-- Как минимум 1 изображение -->
+    <!-- Ссылка ведёт на бесплатное фото с Unsplash -->
+    <img src="https://images.unsplash.com/photo-1544716278-ca185a87d914?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80" alt="Вид на галактику из космоса">
+
+    <h2>Сравнительные характеристики планет</h2>
+    
+    <!-- Как минимум 1 таблица -->
+    <table>
+        <thead>
+            <tr>
+                <th>Планета</th>
+                <th>Диаметр (км)</th>
+                <th>Год (земных дней)</th>
+                <th>Температура (°C)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Меркурий</td>
+                <td>4 880</td>
+                <td>88</td>
+                <td>-170 до +430</td>
+            </tr>
+            <tr>
+                <td>Венера</td>
+                <td>12 104</td>
+                <td>225</td>
+                <td>+465</td>
+            </tr>
+            <tr>
+                <td>Земля</td>
+                <td>12 742</td>
+                <td>365</td>
+                <td>+15 (средн.)</td>
+            </tr>
+            <tr>
+                <td>Марс</td>
+                <td>6 779</td>
+                <td>687</td>
+                <td>-65 (средн.)</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+</body>
+</html>
